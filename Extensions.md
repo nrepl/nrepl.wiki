@@ -20,11 +20,16 @@ they can each see what the others are doing".
 
 ## Middlewares
 
-* [Piggieback](https://github.com/cemerick/piggieback), which adds
-  ClojureScript support to any nREPL session (though you should probably use
-  [Austin](https://github.com/cemerick/austin), which itself uses Piggieback,
-  wrapping it with some bits that make ClojureScript REPLs _very_ easy to start,
-  configure, and manage).
+* Clojurescript support to nREPL session
+  * [Piggieback](https://github.com/cemerick/piggieback), which  (though you should probably use
+  * [Austin](https://github.com/cemerick/austin), which itself uses Piggieback,
+  * [Weasel](https://github.com/tomjakubowski/weasel)
+  * [figwheel](https://github.com/bhauman/lein-figwheel)
+  * [drawbridge-cljs](https://github.com/hiredman/drawbridge-cljs)
+* [drawbridge](https://github.com/cemerick/drawbridge).
+* [cider-nrepl](https://github.com/clojure-emacs/cider-nrepl) A collection of nREPL middleware designed to enhance CIDER.
+* [nrepl-client](https://www.npmjs.com/package/nrepl-client)
+* [nrepl-refactor](https://github.com/clojure-emacs/refactor-nrepl)
 * [nrepl-middleware](https://github.com/pallet/ritz/tree/develop/nrepl-middleware),
   part of [ritz](https://github.com/pallet/ritz) that provides a variety of
 nREPL middleware supporting various enhanced REPL operations (including
