@@ -11,7 +11,7 @@ If you've created an nREPL client, transport, or middleware, add it here!
 
 * [nrepl-hornetq](https://github.com/pallet/ritz/blob/develop/nrepl-hornetq),
   which routes nREPL messages over [HornetQ](http://www.jboss.org/hornetq/).
-* [Drawbridge](http://github.com/cemerick/drawbridge), Ring middleware
+* [Drawbridge](http://github.com/nrepl/drawbridge), Ring middleware
   implementing an nREPL HTTP/HTTPS endpoint and an nREPL transport to connect
 to such endpoints.
 * [concerto](https://github.com/jamii/concerto/), which "adds a broadcast mode
@@ -20,14 +20,14 @@ they can each see what the others are doing".
 
 ## Middlewares
 
-* Clojurescript support to nREPL session
+* ClojureScript support to nREPL session
   * [Piggieback](https://github.com/cemerick/piggieback), which  (though you should probably use
   * [Austin](https://github.com/cemerick/austin), which itself uses Piggieback,
   * [Weasel](https://github.com/tomjakubowski/weasel)
   * [figwheel](https://github.com/bhauman/lein-figwheel)
   * [drawbridge-cljs](https://github.com/hiredman/drawbridge-cljs)
 * [drawbridge](https://github.com/cemerick/drawbridge).
-* [cider-nrepl](https://github.com/clojure-emacs/cider-nrepl) A collection of nREPL middleware designed to enhance CIDER.
+* [cider-nrepl](https://github.com/clojure-emacs/cider-nrepl) A collection of nREPL middleware designed to enhance CIDER (and Clojure editors in general).
 * [nrepl-client](https://www.npmjs.com/package/nrepl-client)
 * [nrepl-refactor](https://github.com/clojure-emacs/refactor-nrepl)
 * [nrepl-middleware](https://github.com/pallet/ritz/tree/develop/nrepl-middleware),
