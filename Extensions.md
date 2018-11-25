@@ -15,8 +15,11 @@ If you've created an nREPL client, transport, or middleware, add it here!
   implementing an nREPL HTTP/HTTPS endpoint and an nREPL transport to connect
 to such endpoints.
 * [concerto](https://github.com/jamii/concerto/), which "adds a broadcast mode
-  to nrepl, so that when multiple users are logged into the same nrepl server
+  to nREPL, so that when multiple users are logged into the same nREPL server
 they can each see what the others are doing".
+* [fastlane](https://github.com/nrepl/fastlane), which adds transit transport
+  to nREPL using [transit-clj](https://github.com/cognitect/transit-clj).
+  It supports message pack, json and json verbose.
 
 ## Middlewares
 
