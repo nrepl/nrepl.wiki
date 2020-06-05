@@ -51,3 +51,4 @@ with datomic's codeq"
 * [nrepl-transcript](https://github.com/jonase/nrepl-transcript), saves transcripts of repl interactions.
 * [Javert](https://github.com/technomancy/javert) provides a basic object inspector
 * [nrepl-rebl](https://github.com/DaveWM/nrepl-rebl) sends eval'd forms to [REBL](http://rebl.cognitect.com/download.html)
+* [nREBL](https://github.com/RickMoynihan/nrebl.middleware) sends eval'd forms to [REBL](http://rebl.cognitect.com/download.html)
